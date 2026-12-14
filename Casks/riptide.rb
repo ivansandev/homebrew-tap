@@ -1,6 +1,6 @@
 cask "riptide" do
-  version "1.0.1"
-  sha256 "d47555a0b8266d7bce2e8cdfdf1335d5fe356320f1adbbe4666ebe3dba1514b9"
+  version "1.1.0"
+  sha256 "de5bcb58aec36cfde369005d0aad877c1dfe617cc439dab8c16d84b1277445f5"
 
   url "https://github.com/ivansandev/riptide/releases/download/v#{version}/Riptide-#{version}.dmg"
   name "Riptide"
